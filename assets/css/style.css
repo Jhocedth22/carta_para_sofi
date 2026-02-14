@@ -242,4 +242,73 @@ body {
   .text {
     font-size: 1em; /* Ajuste del tamaño de fuente */
   }
+  /* ========================= */
+/* 📱 DISEÑO OPTIMIZADO CELULAR */
+/* ========================= */
+@media screen and (max-width: 600px) {
+
+  body {
+    height: auto;
+    overflow-x: hidden;
+    padding: 20px 0;
+  }
+
+  #card {
+    position: relative;   /* quitamos fixed */
+    width: 95%;
+    height: auto;
+    margin: 20px auto;
+    left: 0;
+    top: 0;
+    flex-direction: column;  /* se apilan verticalmente */
+  }
+
+  .side {
+    width: 100%;
+    height: auto;
+    transform: none; /* quitamos skew en móvil */
+    margin-bottom: 15px;
+  }
+
+  .side.one {
+    display: none; /* ocultamos la tapa decorativa */
+  }
+
+  .side.two {
+    transform: none;
+    padding: 20px;
+  }
+
+  #card h2 {
+    font-size: 1.8em;
+  }
+
+  #card p {
+    font-size: 1.1em;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  /* Ajustamos el sobre */
+  .valentines-day {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    margin-top: 50px;
+  }
+
+  .heart {
+    width: 120px;
+    height: 120px;
+  }
+
+  .heart:before,
+  .heart:after {
+    width: 120px;
+    height: 120px;
+  }
+
+}
+
 }
